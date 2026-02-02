@@ -143,11 +143,3 @@ This dashboard uncovers a critical reality — the United States faces a global 
 By integrating additional data like trade volume, product categories, and revenue estimates, this dashboard can evolve into a powerful strategic tool for trade policymakers. It provides clear evidence that reforms, renegotiations, and fairer trade deals are needed to ensure balanced international commerce.
 sans-serif
 
- 
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-    </a>
-    <a href="https://github.com/saksham436/Resume/blob/main/Saksham_cv.pdf" download>
-      <img src="https://img.shields.io/badge/Resume-Download-green?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume">
-    </a>
-  </div>
-</div>
